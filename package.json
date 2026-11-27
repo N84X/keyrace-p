@@ -1,0 +1,1 @@
+{"name":"keyrace","version":"0.1.0","private":true,"license":"MIT","description":"LAN対戦タイピングゲーム","scripts":{"start":"node server.js"}}

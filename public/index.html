@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Keyrace | タイピング対戦</title>
+<link rel="stylesheet" href="/style.css">
+<header><b><i>⌁</i> KEYRACE</b><span id="connection">接続中</span></header>
+<main><h1>タイピング<span>対戦</span></h1>
+<section class="arena"><div class="top"><b id="mode">スコア対戦</b><span id="clock" hidden></span><small id="round">ROUND —</small></div>
+<div class="stage"><p id="rules">先に打ち終えたら、2人とも次のお題へ進みます。</p><h2 id="title" aria-live="polite">接続中…</h2><div id="phrase" hidden></div><p id="hint"></p>
+<input id="entry" hidden aria-label="お題を入力" placeholder="ここに入力" autocomplete="off" autocapitalize="off" spellcheck="false">
+<p id="speed" hidden></p>
+<form id="settings" hidden><label for="seconds">対戦時間</label> <input id="seconds" type="number" min="1" step="1" required> 秒 <button>適用</button></form>
+<div id="inputSettings" hidden><label for="inputMode">自分の入力方式</label> <select id="inputMode"><option value="romaji">ローマ字入力</option><option value="kana">かな入力</option></select></div>
+<div id="kanaSettings" hidden><label for="kanaMethod">かなの入力方法</label> <select id="kanaMethod"><option value="ime">OSの日本語IME</option><option value="jis">JIS配列で直接入力</option></select></div>
+<button id="ready" disabled>準備完了</button></div>
+<section id="opponent" hidden><h3>相手の入力</h3><div id="opponentPhrase"></div></section>
+<div class="tracks" id="tracks"></div></section>
+<section class="invite"><div><h3>対戦相手を招待</h3><p>同じWi-Fi・LANの相手に参加用URLを共有してください。</p></div><div id="links"></div></section></main><script src="/romaji.js"></script><script src="/kana.js"></script><script src="/game.js"></script></html>
